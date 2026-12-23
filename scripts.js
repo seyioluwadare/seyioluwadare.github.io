@@ -1,264 +1,155 @@
-// Global variables
-let allPublications = [];
-let showingSelected = true;
+const toggle = document.querySelector('.nav-toggle');
+const nav = document.querySelector('#main-nav');
 
-// Initialize the page
-document.addEventListener('DOMContentLoaded', function() {
-  // Load publications data only on pages that show publications
-  const hasPublicationsArea = !!document.getElementById('publications-container') || !!document.getElementById('toggle-publications');
-  if (hasPublicationsArea) {
-    loadPublications();
-  }
-  
-  // Initialize animation delays for sections
-  const sections = document.querySelectorAll('section');
-  sections.forEach((section, index) => {
-    section.style.animationDelay = `${index * 0.1}s`;
-  });
-  
-  // Add event listener for toggle button
-  const toggleButton = document.getElementById('toggle-publications');
-  if (toggleButton) {
-    toggleButton.addEventListener('click', togglePublications);
-  }
+document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
-  // Mobile nav toggle (kept minimal and CSS-driven)
-  const navToggle = document.querySelector('.nav-toggle');
-  const mainNav = document.getElementById('main-nav');
+function setMenu(open) {
+  toggle.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+}
 
-  if (navToggle && mainNav) {
-    navToggle.addEventListener('click', () => {
-      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
-      navToggle.setAttribute('aria-expanded', String(!expanded));
-      mainNav.classList.toggle('open');
-    });
-
-    // Close nav when a link is clicked (on mobile)
-    mainNav.addEventListener('click', (e) => {
-      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
-        navToggle.setAttribute('aria-expanded', 'false');
-        mainNav.classList.remove('open');
-      }
-    });
-
-    // Close nav when resizing to desktop
-    window.addEventListener('resize', () => {
-      if (window.innerWidth > 768) {
-        navToggle.setAttribute('aria-expanded', 'false');
-        mainNav.classList.remove('open');
-      }
-    });
-
-    // Allow Escape to close the menu
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        navToggle.setAttribute('aria-expanded', 'false');
-        mainNav.classList.remove('open');
-      }
-    });
-  }
-
-  // Highlight the current nav link
-  try {
-    const navLinks = document.querySelectorAll('#main-nav a');
-    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-    navLinks.forEach(a => {
-      const href = a.getAttribute('href');
-      // Normalize index.html and root
-      if (href === currentPath || (href === 'index.html' && currentPath === '')) {
-        a.classList.add('nav-active');
-      }
-      // Also handle anchors like index.html#about
-      if (href && href.split('#')[0] === currentPath) {
-        a.classList.add('nav-active');
-      }
-    });
-  } catch (e) {
-    // ignore
+toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+document.addEventListener('click', event => {
+  if (!toggle.contains(event.target)) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav.classList.contains('open')) {
+    setMenu(false);
+    toggle.focus();
   }
 });
+matchMedia('(max-width: 900px)').addEventListener('change', () => setMenu(false));
+nav.closest('header').classList.add('interactive');
 
-// Load publications from JSON file
-function loadPublications() {
-  fetch('publications.json')
-    .then(response => {
-      if (!response.ok) {
-        throw new Error(`Network response was not ok: ${response.status}`);
-      }
-      return response.json();
-    })
-    .then(data => {
-      console.log("Publications loaded successfully:", data);
-      allPublications = data.publications;
-      renderPublications(true);
-    })
-    .catch(error => {
-      console.error('Error loading publications:', error);
-      // Create fallback publications display if JSON loading fails
-      displayFallbackPublications();
-    });
+const zoom = document.querySelector('dialog .zoom');
+if (zoom) {
+  const viewport = document.getElementById('figure-view');
+  function setActualSize(enabled) {
+    viewport.classList.toggle('actual-size', enabled);
+    zoom.textContent = enabled ? 'Fit to window' : 'Actual size';
+    viewport.scrollTo(0, 0);
+  }
+  zoom.addEventListener('click', () => setActualSize(!viewport.classList.contains('actual-size')));
+  zoom.closest('dialog').addEventListener('close', () => setActualSize(false));
 }
 
-// Fallback if JSON loading fails
-function displayFallbackPublications() {
-  const container = document.getElementById('publications-container');
-  if (!container) return; // nothing to do on pages without publications
-  container.innerHTML = `Error loading publications.`;
-}
+const list = document.querySelector('#publications-container');
+if (list) loadPublications().catch(error => console.error('Publication data unavailable', error));
 
-// Toggle between showing all or selected publications
-function togglePublications() {
-  showingSelected = !showingSelected;
-  renderPublications(showingSelected);
-  
-  // Update button text
-  const toggleButton = document.getElementById('toggle-publications');
-  if (toggleButton) toggleButton.textContent = showingSelected ? 'Show All' : 'Show Selected';
-  const toggleHeader = document.getElementById('toggle-header');
-  if (toggleHeader) toggleHeader.textContent = showingSelected ? 'Selected Publications' : 'All Publications';
-}
-
-// Render publications based on selection state
-function renderPublications(selectedOnly) {
-  const publicationsContainer = document.getElementById('publications-container');
-  if (!publicationsContainer) return; // nothing to render on this page
-  publicationsContainer.innerHTML = '';
-
-  const pubsToShow = selectedOnly ? 
-    allPublications.filter(pub => pub.selected === 1) : 
-    allPublications;
-
-  pubsToShow.forEach(publication => {
-    const pubElement = createPublicationElement(publication);
-    publicationsContainer.appendChild(pubElement);
+async function loadPublications() {
+  const response = await fetch('publications.json');
+  if (!response.ok) throw new Error(response.statusText);
+  const {publications} = await response.json();
+  const filters = document.querySelector('.filters');
+  const buttons = [...filters.querySelectorAll('button')];
+  const dialog = document.querySelector('dialog');
+  const figure = dialog.querySelector('img');
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
   });
-}
 
-// Create HTML element for a publication
-function createPublicationElement(publication) {
-  const pubItem = document.createElement('div');
-  pubItem.className = 'publication-item';
-  
-  // Create thumbnail
-  const thumbnail = document.createElement('div');
-  thumbnail.className = 'pub-thumbnail';
-  thumbnail.onclick = () => openModal(publication.thumbnail);
-  
-  const thumbnailImg = document.createElement('img');
-  thumbnailImg.src = publication.thumbnail;
-  thumbnailImg.alt = `${publication.title} thumbnail`;
-  thumbnail.appendChild(thumbnailImg);
-  
-  // Create content container
-  const content = document.createElement('div');
-  content.className = 'pub-content';
-  
-  // Add title
-  const title = document.createElement('div');
-  title.className = 'pub-title';
-  title.textContent = publication.title;
-  content.appendChild(title);
-  
-  // Add authors with highlight
-  const authors = document.createElement('div');
-  authors.className = 'pub-authors';
-  
-  // Format authors with highlighting
-  let authorsHTML = '';
-  publication.authors.forEach((author, index) => {
-    // Highlight your name when it appears in the author list
-    if (author.includes('Seyi Oluwadare')) {
-      authorsHTML += `<span class="highlight-name">${author}</span>`;
+  const categories = {
+    journal: 'Journal article',
+    technical: 'Technical article',
+    conference: 'Conference paper',
+    forthcoming: 'Recent & forthcoming'
+  };
+
+  const placeholder = document.querySelector('#figure-placeholder');
+  function unavailableFigure() {
+    return placeholder.content.cloneNode(true);
+  }
+
+  function renderPaper(paper) {
+    const article = document.createElement('article');
+    const info = document.createElement('div');
+    const label = document.createElement('small');
+    const title = document.createElement('h3');
+    const authors = document.createElement('p');
+    const venue = document.createElement('p');
+    label.textContent = paper.year + ' · ' + categories[paper.type];
+    if (paper.url) {
+      const link = document.createElement('a');
+      link.href = paper.url;
+      link.textContent = paper.title;
+      const external = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      const arrow = document.createElementNS(external.namespaceURI, 'use');
+      arrow.setAttribute('href', 'images/icons.svg#arrow');
+      external.setAttribute('class', 'icon');
+      external.setAttribute('aria-hidden', 'true');
+      external.append(arrow);
+      link.append(external);
+      title.append(link);
     } else {
-      authorsHTML += author;
+      title.textContent = paper.title;
     }
-
-    if (index < publication.authors.length - 1) {
-      authorsHTML += ', ';
+    const [before, after] = paper.authors.split('Seyi Oluwadare');
+    authors.append(before);
+    if (after !== undefined) {
+      const name = document.createElement('strong');
+      name.textContent = 'Seyi Oluwadare';
+      authors.append(name, after);
     }
-  });
-  
-  authors.innerHTML = authorsHTML;
-  content.appendChild(authors);
-  
-  // Add venue with award if present
-  const venueContainer = document.createElement('div');
-  venueContainer.className = 'pub-venue-container';
-  
-  const venue = document.createElement('div');
-  venue.className = 'pub-venue';
-  venue.textContent = publication.venue;
-  venueContainer.appendChild(venue);
-  
-  // Add award if it exists
-  if (publication.award && publication.award.length > 0) {
-    const award = document.createElement('div');
-    award.className = 'pub-award';
-    award.textContent = publication.award;
-    venueContainer.appendChild(award);
+    venue.className = 'venue';
+    venue.textContent = paper.venue;
+    info.append(label, title, authors, venue);
+    if (paper.thumbnail && paper.figureCredit) {
+      const credit = document.createElement('p');
+      credit.className = 'figure-credit';
+      credit.textContent = paper.figureCredit;
+      info.append(credit);
+    }
+    if (paper.thumbnail) {
+      const button = document.createElement('button');
+      const image = document.createElement('img');
+      button.className = 'thumbnail';
+      image.addEventListener('error', () => {
+        button.replaceWith(unavailableFigure());
+        info.querySelector('.figure-credit')?.remove();
+      }, {once: true});
+      if (paper.hideEmbeddedCaption) image.classList.add('plot-only');
+      image.src = paper.thumbnail;
+      image.alt = paper.figureAlt || 'Figure from ' + paper.title;
+      button.setAttribute('aria-label', 'Enlarge figure for ' + paper.title);
+      button.append(image);
+      button.addEventListener('click', () => {
+        figure.className = image.className;
+        figure.src = image.src;
+        figure.alt = image.alt;
+        dialog.showModal();
+      });
+      article.append(button);
+    } else {
+      article.append(unavailableFigure());
+    }
+    article.append(info);
+    return article;
   }
-  
-  content.appendChild(venueContainer);
-  
-  // Add links if they exist
-  if (publication.links) {
-    const links = document.createElement('div');
-    links.className = 'pub-links';
-    
-    if (publication.links.pdf) {
-      const pdfLink = document.createElement('a');
-      pdfLink.href = publication.links.pdf;
-      pdfLink.textContent = '[PDF]';
-      links.appendChild(pdfLink);
+
+  function filter(type) {
+    for (const button of buttons) {
+      button.setAttribute('aria-pressed', String(button.dataset.filter === type));
     }
-    
-    if (publication.links.code) {
-      const codeLink = document.createElement('a');
-      codeLink.href = publication.links.code;
-      codeLink.textContent = '[Code]';
-      links.appendChild(codeLink);
-    }
-    
-    if (publication.links.project) {
-      const projectLink = document.createElement('a');
-      projectLink.href = publication.links.project;
-      projectLink.textContent = '[Project Page]';
-      links.appendChild(projectLink);
-    }
-    
-    content.appendChild(links);
+    const papers = publications.filter(p => type === 'all' || type === p.type);
+    list.replaceChildren(...papers.map(renderPaper));
   }
-  
-  // Assemble the publication item
-  pubItem.appendChild(thumbnail);
-  pubItem.appendChild(content);
-  
-  return pubItem;
-}
 
-// Modal functionality for viewing original images
-function openModal(imageSrc) {
-  const modal = document.getElementById('imageModal');
-  const modalImg = document.getElementById('modalImage');
-  modal.style.display = "block";
-  setTimeout(() => {
-    modal.classList.add('show');
-  }, 10);
-  modalImg.src = imageSrc;
-}
-
-function closeModal() {
-  const modal = document.getElementById('imageModal');
-  modal.classList.remove('show');
-  setTimeout(() => {
-    modal.style.display = "none";
-  }, 300);
-}
-
-// Close modal when clicking outside the image
-window.onclick = function(event) {
-  const modal = document.getElementById('imageModal');
-  if (event.target == modal) {
-    closeModal();
+  filters.hidden = false;
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      filter(button.dataset.filter);
+      history.replaceState(null, '', '#' + button.dataset.filter);
+    });
   }
+  function readFilter() {
+    const type = location.hash.slice(1);
+    if (buttons.some(b => b.dataset.filter === type)) {
+      filter(type);
+      filters.scrollIntoView({block: 'nearest'});
+    } else {
+      filter('all');
+    }
+  }
+  readFilter();
+  window.addEventListener('hashchange', readFilter);
 }

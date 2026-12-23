@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="747" viewBox="0 0 828 747">
+  <title>Flexible manufacturing workstation</title>
+  <desc>Vector reconstruction of the supplied illustration of a technician using a monitor, tools and component bins at an assembly bench.</desc>
+  <defs>
+    <pattern id="holes" width="30" height="26" x="392" y="92" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="13" r="3.2" fill="#141414"/>
+    </pattern>
+    <linearGradient id="cloth" x2="1" y2=".75">
+      <stop stop-color="#0e525e"/><stop offset=".6" stop-color="#176b77"/><stop offset="1" stop-color="#1c7982"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="1" y2=".4">
+      <stop stop-color="#e1e1e1"/><stop offset=".5" stop-color="#fafafa"/><stop offset="1" stop-color="#bbb"/>
+    </linearGradient>
+    <linearGradient id="trousers" x2="1" y2=".2">
+      <stop stop-color="#222"/><stop offset=".5" stop-color="#333"/><stop offset="1" stop-color="#212121"/>
+    </linearGradient>
+    <g id="handle"><path fill="#238791" d="M0 0h136v9H0z"/></g>
+    <g id="wheel">
+      <path d="M0 0v18q4 30 37 23l10-9V0Z" fill="#1b6e76"/>
+      <ellipse cx="47" cy="24" rx="13" ry="22" fill="white"/>
+      <ellipse cx="48" cy="24" rx="6" ry="12" fill="#313335"/>
+      <path d="M18 11v14q1 9 9 10h5l-3-20z" fill="white"/>
+    </g>
+    <g id="bin">
+      <path d="M0 0h38l14 18v17H0Z" fill="#202020"/>
+      <path d="M6 3h28l10 14H8Z" fill="#454545"/>
+      <path d="M2 18h50v17H2Z" fill="#303030"/>
+    </g>
+  </defs>
+  <rect width="828" height="747" fill="white"/>
+  <g fill="white" stroke="#0c0c0c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="322" y="83" width="353" height="266" rx="9"/>
+    <path fill="url(#holes)" stroke="none" d="M334 93h330v239H334z"/>
+    <path fill="#237c86" d="M128 254h30v80h-30z"/>
+    <rect x="41" y="83" width="204" height="173" rx="5" fill="#247f8b"/>
+    <rect x="53" y="95" width="180" height="149" rx="3"/>
+    <path stroke="#269ba6" d="M69 109h148m-60 19h55m-55 15h42m-42 15h18m-18 31h58m-57 17h44"/>
+    <path stroke="#136472" stroke-width="7" d="M72 199v-51m14 48v-23m14 17v-9m11 18v-59m11 54v-28m12 33v-49"/>
+    <path stroke="#288497" d="M69 207h55"/>
+    <circle cx="143" cy="234" r="4" fill="#237a82" stroke-width="2"/>
+    <rect x="80" y="334" width="121" height="20" rx="5"/>
+    <path d="M97 333q0-4 6-4h76q10 0 10 5" stroke="#217982"/>
+    <g stroke-width="3">
+      <path d="M431 129l4 22 10 3 5-25q15 17 3 44l-4 17-9 13-9-15-1-10q-19-20 1-49Z" fill="url(#steel)"/>
+      <path fill="#1c7580" d="M427 178l10 15 6-1 9-12-4 23 8 61q-4 12-11 2l-7-51-2 52q-7 11-12 0l7-64Z"/>
+      <circle cx="439" cy="202" r="4"/>
+      <path fill="url(#steel)" d="M505 129v20l11 6 10-7v-19q19 18-3 41l-1 55q17 12 5 32l-5-17-11-2-4 16q-15-14-1-29l1-54q-23-25-2-42Z"/>
+      <path stroke="#2b747c" d="M514 173v48"/>
+      <path fill="#20818d" d="M574 175h32q23-5 24-32l-3 38h9v20h-54v-9h40v-9h-48Z"/>
+      <circle cx="620" cy="147" r="21" fill="url(#steel)"/>
+      <circle cx="620" cy="147" r="14" fill="#fff"/>
+      <path d="M603 182h10m0-24 12-11" stroke="#217a86"/>
+      <rect x="568" y="175" width="7" height="11"/>
+      <rect x="628" y="251" width="152" height="100" fill="url(#steel)"/>
+      <path d="M640 264h129v75H640zM640 301h129"/>
+      <path fill="#237e89" d="M685 272h39v8h-39zm0 45h39v8h-39z"/>
+    </g>
+    <g stroke-width="3">
+      <use href="#bin" x="356" y="316"/><use href="#bin" x="395" y="316"/>
+      <use href="#bin" x="434" y="316"/><use href="#bin" x="473" y="316"/>
+      <use href="#bin" x="512" y="316"/><use href="#bin" x="551" y="316"/>
+    </g>
+    <path fill="#217581" d="M29 369h21v333H29zm23 248h266v20H52zM790 372h12v283H790z"/>
+    <path fill="#333" d="M26 702h29v11H26z"/>
+    <use href="#wheel" x="338" y="656"/><use href="#wheel" x="744" y="656"/>
+    <path d="M322 368h468v288H322z"/>
+    <path d="M346 387h422v45H346zm0 55h422v45H346zm0 54h422v44H346zm0 55h422v84H346z"/>
+    <g stroke-width="3.6">
+      <use href="#handle" x="567" y="397"/><use href="#handle" x="567" y="451"/>
+      <use href="#handle" x="567" y="505"/><use href="#handle" x="567" y="569"/>
+    </g>
+    <rect x="15" y="351" width="800" height="23" rx="3"/>
+    <g stroke-width="3.2">
+      <path fill="#232323" d="M228 685l35-2 9 19 7 16-1 12q-19 7-53 3-3-8 3-48Zm89 6 38-12q12 14 32 21 22 3 20 23-18 14-87 10Z"/>
+      <path d="M225 723q38 1 52-6m42 6q66 5 86-8" fill="none"/>
+      <path fill="url(#trousers)" d="M248 287h116l12 74q5 25-5 33l-4 81-3 55 3 8-3 40 2 68 10 40-12 17-48 1-11-14 2-25-3-58 2-59-5-44-5-67-8 54-5 56-3 23 3 61-3 45-9 16 3 12-46-1-5-12 6-41-4-55 6-36-5-20 7-19-1-39 7-76-5-15 4-46Z"/>
+      <path d="M243 334l28 1-3 28h-28m79-30h44l-1 27-39 4zM294 423l3-79m-58 27q21 22 56 5m5 2 64 16m-130 149 33 9m44-25 44 8m-35 121 39 13m-132-17 25 10" stroke-width="2.2" stroke="#1b1b1b" fill="none"/>
+      <path d="M246 292h118v21H246z" fill="#121212"/>
+      <path d="M255 296h12v19h-12zm55 0h10v19h-10zm34 0h11v19h-11z" fill="#393939"/>
+      <path fill="#f5bf99" d="M209 213q-19 50-1 61 17 12 47 10l3-45zm164 18 32 49q11 21 25 9 7-4 5-26l-9-21-15-31Z"/>
+      <path fill="#f5bf99" d="M294 119l-2-35q-12-9-5-24l13 3 56-28 18 28q-2 20-18 24l-11 30Z"/>
+      <path fill="#1e1e1e" d="M297 83q-9-18-7-42 0-21 17-29l13-2q16-17 44 4 4 10 15 14 6 10-6 28l-7 7q-3-12-11 1l-8 21-10-4q-20 6-40 2Z"/>
+      <path fill="url(#cloth)" d="M274 114q5-24 44-13l19 4q11-10 20 18l26 12q15 6 22 43l22 46-40 14-14-18-4 32q5 31-3 46l-49 1-69-3q-12-7-10-28l3-34q-22 2-40-10l12-52q7-30 25-34Z"/>
+      <path d="M275 114q54-7 83 10m-122 64 5 46m129-43 3 30m-136 6 9-5m121-13-6-20" fill="none" stroke-width="2.6"/>
+      <path d="M392 245l7 31m-9-33-2 23m31 8-2 9" fill="none" stroke="#b97c5d" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

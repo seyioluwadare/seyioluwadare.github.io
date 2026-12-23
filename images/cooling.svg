@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 126" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+ <linearGradient id="surface" x2="1" y2=".4"><stop stop-color="#faffff"/><stop offset=".55" stop-color="#a0ded6"/><stop offset="1" stop-color="#50b3ae"/></linearGradient>
+ <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M0 0H15V15" stroke="#80beb8" stroke-width=".5"/></pattern>
+ </defs>
+ <path fill="url(#grid)" opacity=".42" d="M0 0h340v126H0z"/>
+<g stroke="#12646b" stroke-width="1" fill="url(#surface)">
+<path d="M93 79L161 49L247 77V86L179 117L93 88Z"/>
+<path d="M93 79L179 108L247 77M179 108V117"/>
+<defs><g id="fin">
+<path d="M93 79V41L161 12L165 13V51L97 81Z"/>
+<path d="M97 81V42L165 13M93 41L97 42"/>
+</g></defs>
+<use href="#fin" x="0" y="0.00"/>
+<use href="#fin" x="8" y="2.65"/>
+<use href="#fin" x="16" y="5.30"/>
+<use href="#fin" x="24" y="7.95"/>
+<use href="#fin" x="32" y="10.60"/>
+<use href="#fin" x="40" y="13.25"/>
+<use href="#fin" x="48" y="15.90"/>
+<use href="#fin" x="56" y="18.55"/>
+<use href="#fin" x="64" y="21.20"/>
+<use href="#fin" x="72" y="23.85"/>
+<use href="#fin" x="80" y="26.50"/></g><g stroke="#208c8a" stroke-width=".95">
+<path d="M-18 76q40 15 82 -4l26 -12m-7 -1l7 1 -4 6" opacity=".75"/>
+<path d="M201 25q40 -20 62 -7t85 0" opacity=".65"/>
+<path d="M-8 80q40 15 82 -4l28 -12m-7 -1l7 1 -4 6" opacity=".75"/>
+<path d="M209 29q40 -20 62 -7t85 0" opacity=".65"/>
+<path d="M2 84q40 15 82 -4l30 -12m-7 -1l7 1 -4 6" opacity=".75"/>
+<path d="M217 33q40 -20 62 -7t85 0" opacity=".65"/>
+<path d="M12 88q40 15 82 -4l32 -12m-7 -1l7 1 -4 6" opacity=".75"/>
+<path d="M225 37q40 -20 62 -7t85 0" opacity=".65"/>
+<path d="M22 92q40 15 82 -4l34 -12m-7 -1l7 1 -4 6" opacity=".75"/>
+<path d="M233 41q40 -20 62 -7t85 0" opacity=".65"/>
+<path d="M32 96q40 15 82 -4l36 -12m-7 -1l7 1 -4 6" opacity=".75"/>
+<path d="M241 45q40 -20 62 -7t85 0" opacity=".65"/>
+<path d="M42 100q40 15 82 -4l38 -12m-7 -1l7 1 -4 6" opacity=".75"/>
+<path d="M249 49q40 -20 62 -7t85 0" opacity=".65"/></g>
+</svg>

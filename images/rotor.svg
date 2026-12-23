@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 126" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+ <linearGradient id="surface" x2="1" y2=".4"><stop stop-color="#faffff"/><stop offset=".55" stop-color="#a0ded6"/><stop offset="1" stop-color="#50b3ae"/></linearGradient>
+ <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M0 0H15V15" stroke="#80beb8" stroke-width=".5"/></pattern>
+ </defs>
+ <path fill="url(#grid)" opacity=".42" d="M0 0h340v126H0z"/>
+<g stroke="#2a9e9e" stroke-width=".75">
+<path opacity=".48" d="M-5 23 C65 -17 90 33 158 18 S243 -15 345 9"/>
+<path opacity=".48" d="M-5 29 C65 -11 90 39 158 24 S243 -9 345 15"/>
+<path opacity=".48" d="M-5 35 C65 -5 90 45 158 30 S243 -3 345 21"/>
+<path opacity=".48" d="M-5 41 C65 1 90 51 158 36 S243 3 345 27"/>
+<path opacity=".48" d="M-5 47 C65 7 90 57 158 42 S243 9 345 33"/>
+<path opacity=".48" d="M-5 53 C65 13 90 63 158 48 S243 15 345 39"/>
+<path opacity=".48" d="M-5 59 C65 19 90 69 158 54 S243 21 345 45"/>
+<path opacity=".48" d="M-5 65 C65 25 90 75 158 60 S243 27 345 51"/>
+<path opacity=".48" d="M-5 71 C65 31 90 81 158 66 S243 33 345 57"/>
+<path opacity=".48" d="M-5 77 C65 37 90 87 158 72 S243 39 345 63"/>
+<path opacity=".48" d="M-5 83 C65 43 90 93 158 78 S243 45 345 69"/>
+<path opacity=".48" d="M-5 89 C65 49 90 99 158 84 S243 51 345 75"/>
+<path opacity=".48" d="M-5 95 C65 55 90 105 158 90 S243 57 345 81"/>
+<path opacity=".48" d="M-5 101 C65 61 90 111 158 96 S243 63 345 87"/>
+<path opacity=".48" d="M-5 107 C65 67 90 117 158 102 S243 69 345 93"/>
+<path opacity=".48" d="M-5 113 C65 73 90 123 158 108 S243 75 345 99"/></g>
+<g transform="translate(166 58)" stroke="#12646b" stroke-width="1.25" fill="url(#surface)">
+<path d="M-3 1L-5 72H6L3 1Z"/><path d="M-3 5L7 3Q24-4 24-7Q20-12 2-7L-3-4Z"/>
+<g transform="skewY(-9) scale(.93 1)">
+<circle r="52" stroke-dasharray="3 4" stroke-width=".65" fill="none"/>
+<defs><g id="blade"><path d="M-3-4L-6-15Q-4-35 4-54L5-53L3-5Z"/><path d="M-5-15L4-52" stroke-width=".7"/></g></defs>
+<use href="#blade" transform="rotate(24)"/><use href="#blade" transform="rotate(144)"/><use href="#blade" transform="rotate(264)"/>
+<circle r="6" fill="white"/><circle r="3.5" fill="#389794"/></g>
+</g>
+</svg>

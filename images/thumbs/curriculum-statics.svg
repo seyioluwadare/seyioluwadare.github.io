@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1333" height="833" viewBox="0 0 1333 833" font-family="Arial,sans-serif" text-anchor="middle">
+<title>Statics in an eight-term mechanical engineering curriculum</title>
+<desc>Visual reconstruction of the supplied curricular analytics example. The Statics course has a complexity of 22, a delay of 7 and a blocking factor of 15.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(89,0)">
+<rect x="-79" y="4" width="159" height="31" rx="3"/><text y="26" fill="white" font-size="16" font-weight="bold">Term:1</text>
+<rect x="-79" y="41" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="176" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="311" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="446" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="581" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="717" width="159" height="30" rx="2" fill="none" stroke="#888" stroke-dasharray="4 2"/><text y="737" font-size="13">Complexity: 66</text></g>
+<g transform="translate(255,0)">
+<rect x="-79" y="4" width="159" height="31" rx="3"/><text y="26" fill="white" font-size="16" font-weight="bold">Term:2</text>
+<rect x="-79" y="41" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="176" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="311" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="446" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="581" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="717" width="159" height="30" rx="2" fill="none" stroke="#888" stroke-dasharray="4 2"/><text y="737" font-size="13">Complexity: 54</text></g>
+<g transform="translate(422,0)">
+<rect x="-79" y="4" width="159" height="31" rx="3"/><text y="26" fill="white" font-size="16" font-weight="bold">Term:3</text>
+<rect x="-79" y="41" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="176" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="311" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="446" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="581" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="717" width="159" height="30" rx="2" fill="none" stroke="#888" stroke-dasharray="4 2"/><text y="737" font-size="13">Complexity: 58</text></g>
+<g transform="translate(588,0)">
+<rect x="-79" y="4" width="159" height="31" rx="3"/><text y="26" fill="white" font-size="16" font-weight="bold">Term:4</text>
+<rect x="-79" y="41" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="176" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="311" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="446" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="581" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="716" width="159" height="82" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="804" width="159" height="22" rx="2" fill="none" stroke="#888" stroke-dasharray="4 2"/><text y="820" font-size="13">Complexity: 56</text></g>
+<g transform="translate(753,0)">
+<rect x="-79" y="4" width="159" height="31" rx="3"/><text y="26" fill="white" font-size="16" font-weight="bold">Term:5</text>
+<rect x="-79" y="41" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="176" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="311" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="446" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="581" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="716" width="159" height="82" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="804" width="159" height="22" rx="2" fill="none" stroke="#888" stroke-dasharray="4 2"/><text y="820" font-size="13">Complexity: 41</text></g>
+<g transform="translate(918,0)">
+<rect x="-79" y="4" width="159" height="31" rx="3"/><text y="26" fill="white" font-size="16" font-weight="bold">Term:6</text>
+<rect x="-79" y="41" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="176" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="311" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="446" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="581" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="716" width="159" height="82" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="804" width="159" height="22" rx="2" fill="none" stroke="#888" stroke-dasharray="4 2"/><text y="820" font-size="13">Complexity: 33</text></g>
+<g transform="translate(1083,0)">
+<rect x="-79" y="4" width="159" height="31" rx="3"/><text y="26" fill="white" font-size="16" font-weight="bold">Term:7</text>
+<rect x="-79" y="41" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="176" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="311" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="447" width="159" height="30" rx="2" fill="none" stroke="#888" stroke-dasharray="4 2"/><text y="467" font-size="13">Complexity: 15</text></g>
+<g transform="translate(1249,0)">
+<rect x="-79" y="4" width="159" height="31" rx="3"/><text y="26" fill="white" font-size="16" font-weight="bold">Term:8</text>
+<rect x="-79" y="41" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="176" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="311" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="446" width="159" height="129" rx="4" fill="#f5f5f5"/>
+<rect x="-79" y="582" width="159" height="30" rx="2" fill="none" stroke="#888" stroke-dasharray="4 2"/><text y="602" font-size="13">Complexity: 14</text></g>
+<g fill="none" stroke="#ddd" stroke-width=".85">
+<path d="M89 225 C172 225 172 225 255 225"/>
+<path d="M89 225 C172 225 172 360 255 360"/>
+<path d="M89 360 C172 360 172 360 255 360"/>
+<path d="M89 360 C255.5 360 255.5 225 422 225"/>
+<path d="M89 495 C172 495 172 225 255 225"/>
+<path d="M89 495 C172 495 172 630 255 630"/>
+<path d="M255 225 Q211 427.5 255 630"/>
+<path d="M255 225 C338.5 225 338.5 225 422 225"/>
+<path d="M255 225 C338.5 225 338.5 360 422 360"/>
+<path d="M255 225 C421.5 225 421.5 495 588 495"/>
+<path d="M255 225 C504 225 504 360 753 360"/>
+<path d="M255 495 C338.5 495 338.5 495 422 495"/>
+<path d="M255 495 C421.5 495 421.5 360 588 360"/>
+<path d="M255 630 C504 630 504 225 753 225"/>
+<path d="M255 630 C504 630 504 360 753 360"/>
+<path d="M422 360 Q392 427.5 422 495"/>
+<path d="M422 360 C505 360 505 495 588 495"/>
+<path d="M422 360 C587.5 360 587.5 495 753 495"/>
+<path d="M255 630 C335 630 332 495 422 495"/>
+<path d="M422 495 C587.5 495 587.5 630 753 630"/>
+<path d="M422 360 C587.5 360 587.5 360 753 360"/>
+<path d="M422 360 C752.5 360 752.5 89 1083 89"/>
+<path d="M422 360 C670 360 670 89 918 89"/>
+<path d="M588 495 C670.5 495 670.5 225 753 225"/>
+<path d="M588 495 C670.5 495 670.5 360 753 360"/>
+<path d="M422 360 C600 360 666 765 918 765"/>
+<path d="M753 225 C918 225 918 89 1083 89"/>
+<path d="M753 225 C835.5 225 835.5 225 918 225"/>
+<path d="M753 360 C835.5 360 835.5 360 918 360"/>
+<path d="M588 360 C753 360 753 225 918 225"/>
+<path d="M588 89 C835.5 89 835.5 89 1083 89"/>
+</g>
+<g fill="none" stroke="#999" stroke-width="1.2">
+<path d="M89 225 C255.5 225 255.5 89 422 89"/>
+<path d="M89 495 C338.5 495 338.5 360 588 360"/>
+</g>
+<g fill="none" stroke="#ff7500" stroke-width="1.8" stroke-dasharray="6 2.5">
+<path d="M422 91 H588"/>
+<path d="M422 91 C503 91 512 227 588 227"/>
+<path d="M422 91 C517 91 488 362 588 362"/>
+<path d="M422 91 C515 91 485 632 569 632"/>
+<path d="M422 91 C536 91 630 156 753 89"/>
+<path d="M588 91 C759 91 752 227 918 227"/>
+<path d="M588 89 Q511 360 588 630"/>
+<path d="M588 225 Q535 428 588 630"/>
+<path d="M588 227 C643 310 707 608 753 632"/>
+<path d="M588 227 C644 331 680 362 753 362"/>
+<path d="M588 227 C752 214 754 362 918 362"/>
+<path d="M588 362 C797 362 847 227 1083 227"/>
+<path d="M588 632 H753"/>
+<path d="M753 632 C835.5 632 835.5 497 918 497"/>
+<path d="M753 89 Q680 360 753 630"/>
+<path d="M753 91 H918"/>
+<path d="M753 91 C918 91 918 227 1083 227"/>
+<path d="M753 91 Q1001 162 1249 91"/>
+<path d="M918 89 Q855 293 918 495"/>
+<path d="M918 227 H1249"/>
+<path d="M753 630 C785 715 844 782 918 765"/>
+</g>
+<g fill="none" stroke="#3770dc" stroke-width="1.8" stroke-dasharray="6 2.5">
+<path d="M89 225 Q43 360.0 89 495"/>
+<path d="M89 493 C255.5 493 255.5 87 422 87"/>
+<path d="M422 87 C505 87 505 87 588 87"/>
+<path d="M588 89 Q526 360 588 630"/>
+<path d="M588 628 C670.5 628 670.5 628 753 628"/>
+<path d="M753 628 C835.5 628 835.5 493 918 493"/>
+</g>
+<g transform="translate(89,89)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">U190</text></g>
+<g transform="translate(89,225)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#2364d2" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#edaaa4"/><text y="5" font-size="14" fill="black">33</text><text y="31" font-size="12.5" fill="black">Calc 1</text></g>
+<g transform="translate(89,360)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">4</text><text y="31" font-size="12.5" fill="#c7c7c7">Chem 1</text></g>
+<g transform="translate(89,495)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#2364d2" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#981e18"/><text y="5" font-size="14" fill="white">27</text><text y="31" font-size="12.5" fill="black">Physics 1</text></g>
+<g transform="translate(89,630)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">FYS</text></g>
+<g transform="translate(255,89)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">ES110</text></g>
+<g transform="translate(255,225)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">17</text><text y="31" font-size="12.5" fill="#c7c7c7">Calc 2</text></g>
+<g transform="translate(255,360)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">2</text><text y="31" font-size="12.5" fill="#c7c7c7">Chem 2</text></g>
+<g transform="translate(255,495)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">8</text><text y="31" font-size="12.5" fill="#c7c7c7">ES100</text></g>
+<g transform="translate(255,630)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">Physics 2</text></g>
+<g transform="translate(422,89)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#2364d2" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="black"/><text y="5" font-size="14" fill="white">22</text><text y="31" font-size="12.5" fill="black">Statics</text></g>
+<g transform="translate(422,225)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">5</text><text y="31" font-size="12.5" fill="#c7c7c7">Mat Sci</text></g>
+<g transform="translate(422,360)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">4</text><text y="31" font-size="12.5" fill="#c7c7c7">E Sci</text></g>
+<g transform="translate(422,495)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">10</text><text y="31" font-size="12.5" fill="#c7c7c7">E Sci</text></g>
+<g transform="translate(422,630)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">Elective</text></g>
+<g transform="translate(588,89)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="18" stroke="#4776c5" fill="none"/>
+<circle r="16" fill="#12936a"/><text y="5" font-size="14" fill="white">13</text><text y="31" font-size="12.5" fill="black">Strengths</text></g>
+<g transform="translate(588,225)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#12936a"/><text y="5" font-size="14" fill="white">11</text><text y="31" font-size="12.5" fill="black">RBD</text></g>
+<g transform="translate(588,360)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#12936a"/><text y="5" font-size="14" fill="white">8</text><text y="31" font-size="12.5" fill="black">Design</text></g>
+<g transform="translate(588,495)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">14</text><text y="31" font-size="12.5" fill="#c7c7c7">Calc 3</text></g>
+<g transform="translate(588,630)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="18" stroke="#4776c5" fill="none"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">9</text><text y="31" font-size="12.5" fill="black">Lab 1</text></g>
+<g transform="translate(588,765)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">Elective</text></g>
+<g transform="translate(753,89)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#12936a"/><text y="5" font-size="14" fill="white">12</text><text y="31" font-size="12.5" fill="black">Econ</text></g>
+<g transform="translate(753,225)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">7</text><text y="31" font-size="12.5" fill="#c7c7c7">Thermo</text></g>
+<g transform="translate(753,360)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#12936a"/><text y="5" font-size="14" fill="white">8</text><text y="31" font-size="12.5" fill="black">Numerical</text></g>
+<g transform="translate(753,495)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">4</text><text y="31" font-size="12.5" fill="#c7c7c7">AEM</text></g>
+<g transform="translate(753,630)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="18" stroke="#4776c5" fill="none"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">8</text><text y="31" font-size="12.5" fill="black">Lab2</text></g>
+<g transform="translate(753,765)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">Elective</text></g>
+<g transform="translate(918,89)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">7</text><text y="31" font-size="12.5" fill="black">Fluids 2</text></g>
+<g transform="translate(918,225)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">9</text><text y="31" font-size="12.5" fill="black">MME</text></g>
+<g transform="translate(918,360)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">5</text><text y="31" font-size="12.5" fill="black">Vibes</text></g>
+<g transform="translate(918,495)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="18" stroke="#4776c5" fill="none"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">7</text><text y="31" font-size="12.5" fill="black">Lab 3</text></g>
+<g transform="translate(918,630)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">Elective</text></g>
+<g transform="translate(918,765)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#12936a"/><text y="5" font-size="14" fill="white">4</text><text y="31" font-size="12.5" fill="black">Econ</text></g>
+<g transform="translate(1083,89)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">4</text><text y="31" font-size="12.5" fill="#c7c7c7">Tech Elective</text></g>
+<g transform="translate(1083,225)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">8</text><text y="31" font-size="12.5" fill="black">Integrated 1</text></g>
+<g transform="translate(1083,360)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">Elective</text></g>
+<g transform="translate(1249,89)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">5</text><text y="31" font-size="12.5" fill="black">Heat Transfer</text></g>
+<g transform="translate(1249,225)" font-weight="bold">
+<circle r="19.5" fill="white" stroke="#ff7400" stroke-width="1.8" stroke-dasharray="6 2.2"/>
+<circle r="16" fill="#9aebcb"/><text y="5" font-size="14" fill="black">7</text><text y="31" font-size="12.5" fill="black">Integrated 2</text></g>
+<g transform="translate(1249,360)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">Elective</text></g>
+<g transform="translate(1249,495)" font-weight="bold">
+<circle r="16" fill="#e4e4e4"/><text y="5" font-size="14" fill="white">1</text><text y="31" font-size="12.5" fill="#c7c7c7">Elective</text></g>
+<g text-anchor="start" fill="white">
+<path d="M415 128L422 120L429 128Z" fill="#333"/>
+<rect x="369" y="128" width="248" height="95" fill="black" rx="4"/>
+<text x="379" y="154" font-size="15" font-weight="bold">Statics</text>
+<text x="548" y="154" font-size="13">3 Credits</text>
+<rect x="379" y="168" width="75" height="45" rx="3" fill="#333"/><text x="385" y="185" font-size="12">Complexity</text><text x="385" y="203" font-size="13" font-weight="bold">22</text>
+<rect x="460" y="168" width="69" height="45" rx="3" fill="#333"/><text x="466" y="185" font-size="12">Delay</text><text x="466" y="203" font-size="13" font-weight="bold">7</text>
+<rect x="535" y="168" width="71" height="45" rx="3" fill="#333"/><text x="541" y="185" font-size="12">Blocking</text><text x="541" y="203" font-size="13" font-weight="bold">15</text>
+</g></svg>

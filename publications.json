@@ -1,54 +1,122 @@
 {
   "publications": [
     {
-      "id": "1",
+      "type": "conference",
+      "year": 2026,
+      "title": "Validation of temporal curricular analytics graph metrics on historical mechanical engineering degree progress",
+      "authors": "Seyi Oluwadare, Carl David Hoover",
+      "venue": "ASEE Annual Conference & Exposition · June 2026",
+      "url": "https://peer.asee.org/61249",
+      "thumbnail": "images/thumbs/curriculum-statics.svg",
+      "figureAlt": "Eight-term course map highlighting the prerequisites for Statics and the courses that require Statics."
+    },
+    {
+      "type": "conference",
+      "year": 2026,
+      "title": "Preliminary testing of an educational assembly cell designed to study flexible manufacturing operations",
+      "authors": "Seyi Oluwadare, Carl David Hoover",
+      "venue": "ASEE Annual Conference & Exposition · June 2026",
+      "url": "https://peer.asee.org/60546",
+      "thumbnail": "images/thumbs/flexible-manufacturing.svg",
+      "figureAlt": "A technician at an assembly workstation with a monitor, tools and parts bins."
+    },
+    {
+      "type": "journal",
+      "year": 2026,
+      "title": "A critical review of blade vortex interaction in wind turbines and wind farm arrays",
+      "authors": "Seyi Oluwadare et al.",
+      "venue": "Discover Fluid Mechanics, 2(1), Article 20",
+      "url": "https://doi.org/10.1007/s44369-026-00023-5",
+      "thumbnail": "images/thumbs/blade-vortex-fig7.png",
+      "figureAlt": "Blade-tip vortices pair in the near wake, reconnect in the middle wake and break down into turbulence in the far wake.",
+      "figureCredit": "S. R. Oluwadare et al., Discover Fluid Mechanics (2026)."
+    },
+    {
+      "type": "journal",
+      "year": 2026,
+      "title": "Heat transfer performance analysis of steam boiler fin-and-tube heat exchangers under varying geometric dimensions",
+      "authors": "Samson Kolawole Fasogbon, Ibrahim Ademola Fetuga, Ayodele Temitope Oyeniran, Mishael Alelume, John Temitope Onafowokan, Opeyemi Samuel Eso, Tochukwu Anthony Ndokwu, Samuel Olabode Afolabi, Victor Blessed Bassey, Seyi Oluwadare, Olabode Thomas Olakoyejo",
+      "venue": "International Journal of Engineering Systems Modelling and Simulation, 17(2)",
+      "url": "https://doi.org/10.1504/IJESMS.2025.10073555",
+      "thumbnail": "images/thumbs/steamHX.png"
+    },
+    {
+      "type": "technical",
+      "year": 2026,
+      "title": "Spacecraft thermal control in extreme environments: Surviving lunar night and Martian dust",
+      "authors": "Ibrahim Fetuga, Olaoluwa Adeleke, Jefferson Ederhion, Seyi Oluwadare",
+      "venue": "Electronics Cooling · January 27, 2026",
+      "url": "https://www.electronics-cooling.com/2026/01/spacecraft-thermal-control-in-extreme-environments-surviving-lunar-night-and-martian-dust/",
+      "thumbnail": "images/thumbs/spacecraft-thermal-control-fig1.png",
+      "figureAlt": "Arrows show solar radiation, reflected light, planetary infrared radiation, internal heat and deep-space cooling around an orbiting spacecraft.",
+      "figureCredit": "I. Fetuga, O. Adeleke, J. Ederhion and S. Oluwadare, Electronics Cooling. © 2026 Lectrix."
+    },
+    {
+      "type": "conference",
+      "year": 2025,
       "title": "Flow-Driven Rotor Simulations of Seyi-Chunlei Ducted Turbine",
-      "authors": ["Seyi Oluwadare", "Chunlei Liang"],
+      "authors": "Seyi Oluwadare, Chunlei Liang",
       "venue": "2025 AIAA Region I Student Conference, Montreal, Canada",
-      "year": 2025,
-      "thumbnail": "images/thumbs/IsoQ.png",
-      "selected": 1,
-      "links": {"url": "https://doi.org/10.2514/6.2025-97819"}
+      "url": "https://doi.org/10.2514/6.2025-97819",
+      "thumbnail": "images/thumbs/IsoQ.png"
     },
     {
-      "id": "2",
+      "type": "journal",
+      "year": 2025,
       "title": "Optimization of energy grid efficiency with machine learning: A comprehensive review of challenges and opportunities",
-      "authors": ["Fasogbon Samson Kolawole", "Ibrahim Ademola Fetuga", "Ayodele Temitope Oyeniran", "Samuel Adavize Shaibu", "Samuel Afolabi", "Tochukwu Anthony Ndokwu", "Seyi Oluwadare", "John Temitope Onafowokan", "Opeyemi Samuel Eso", "Victor Blessed Bassey"],
+      "authors": "Fasogbon Samson Kolawole, Ibrahim Ademola Fetuga, Ayodele Temitope Oyeniran, Samuel Adavize Shaibu, Samuel Afolabi, Tochukwu Anthony Ndokwu, Seyi Oluwadare, John Temitope Onafowokan, Opeyemi Samuel Eso, Victor Blessed Bassey",
       "venue": "Renewable and Sustainable Energy Reviews, Vol. 223",
-      "year": 2025,
+      "url": "https://doi.org/10.1016/j.rser.2025.115980",
       "thumbnail": "images/thumbs/energy_optimization.png",
-      "selected": 1,
-      "links": {"url": "https://doi.org/10.2514/6.2025-97819"}
+      "figureAlt": "Energy system AI challenges grouped by performance, data, tolerance, technical, automation, operations, monitoring and knowledge.",
+      "hideEmbeddedCaption": true
     },
     {
-      "id": "3",
-      "title": "Heat transfer performance analysis of steam boilers-fin and tube heat exchangers under varying geometric dimensions",
-      "authors": ["Samson Kolawole Fasogbon", "Ibrahim Ademola Fetuga", "Ayodele Temitope Oyeniran", "Mishael Alelume", "John Temitope Onafowokan", "Opeyemi Samuel Eso", "Tochukwu Anthony Ndokwu", "Samuel Olabode Afolabi", "Victor Blessed Bassey", "Seyi Oluwadare", "Olabode Thomas Olakoyejo"],
-      "venue": "International Journal of Engineering Systems Modelling and Simulation",
-      "year": 2025,
-      "thumbnail": "images/thumbs/steamHX.png",
-      "selected": 1,
-      "links": {"url": "https://doi.org/10.1504/IJESMS.2025.10073555"}
-    },
-    {
-      "id": "4",
-      "title": "Computational Heat Transfer Fluid Flow Analysis in a Diamond Hole Microchannel",
-      "authors": ["Olabode T. Olakoyejo", "Ibrahim A. Fetuga", "John T. Onafowokan", "Seyi Oluwadare", "Omotayo Oluwatusin", "Olayinka O. Adewumi", "Adekunle O. Adelaja", "Opeyemi L. Fadipe"],
-      "venue": "FUOYE Journal of Engineering and Technology, Volume 8, Issue 1, March 2023",
+      "type": "journal",
       "year": 2023,
-      "thumbnail": "images/thumbs/diamond_channel.png",
-      "selected": 1,
-      "links": {"pdf": "https://doi.org/10.46792/fuoyejet.v8i1.887"}
+      "title": "Influence of stenosis severity on hemodynamic flow at low Reynolds numbers: A computational fluid dynamics study",
+      "authors": "I. A. Fetuga, O. Oluwatusin, S. M. Abolarin, O. T. Olakoyejo, A. O. Adelaja et al., including Seyi Oluwadare",
+      "venue": "Nigerian Journal of Technological Development, 20(4), 10–24",
+      "thumbnail": "images/thumbs/stenosis.png"
     },
-     {
-      "id": "5",
-      "title": "Computational Study of heat transfer and Entropy Generation in Novel M-Like Structure Microchannel Heat Sink using TiO2 Nanofluid",
-      "authors": ["Fetuga I.A", "Olakoyejo, O.T", "Seyi Oluwadare", "Oluwatusin O", "Adelaja A.O"],
-      "venue": "Uniport Journal of Engineering and Scientific Research (UJESR)",
+    {
+      "type": "journal",
+      "year": 2023,
+      "title": "Computational heat transfer and fluid flow analysis in a diamond hole microchannel",
+      "authors": "Olabode T. Olakoyejo, Ibrahim A. Fetuga, John T. Onafowokan, Seyi Oluwadare, Omotayo Oluwatusin, Olayinka O. Adewumi, Adekunle O. Adelaja, Opeyemi L. Fadipe",
+      "venue": "FUOYE Journal of Engineering and Technology, 8(1)",
+      "url": "https://doi.org/10.46792/fuoyejet.v8i1.887",
+      "thumbnail": "images/thumbs/diamond_channel.png"
+    },
+    {
+      "type": "journal",
       "year": 2022,
-      "thumbnail": "images/thumbs/novel_m_like.png",
-      "selected": 1,
-      "links": {"pdf": "https://www.researchgate.net/publication/387937813_Computational_Study_of_heat_transfer_and_Entropy_Generation_in_Novel_M-Like_Structure_Microchannel_Heat_Sink_using_TiO2_Nanofluid"}
+      "title": "Computational study of heat transfer and entropy generation in a novel M-like structure microchannel heat sink using TiO₂ nanofluid",
+      "authors": "Fetuga I.A, Olakoyejo, O.T, Seyi Oluwadare, Oluwatusin O, Adelaja A.O",
+      "venue": "Uniport Journal of Engineering and Scientific Research (UJESR)",
+      "url": "https://www.researchgate.net/publication/387937813_Computational_Study_of_heat_transfer_and_Entropy_Generation_in_Novel_M-Like_Structure_Microchannel_Heat_Sink_using_TiO2_Nanofluid",
+      "thumbnail": "images/thumbs/novel_m_like.png"
+    },
+    {
+      "type": "forthcoming",
+      "year": 2026,
+      "title": "Constructal design of multi-scale elliptical cooling channels with internal heat generation",
+      "authors": "Seyi Oluwadare et al.",
+      "venue": "Frontiers in Energy Research"
+    },
+    {
+      "type": "forthcoming",
+      "year": 2026,
+      "title": "Reward alone does not certify deployability: Feasibility-aware constrained reinforcement learning for reliable and sustainable AI workload scheduling in data centers",
+      "authors": "Seyi Oluwadare et al.",
+      "venue": "Expert Systems with Applications"
+    },
+    {
+      "type": "forthcoming",
+      "year": 2026,
+      "title": "Flow-driven rotor simulations of the Clarkson ducted wind turbines and diffuser optimization",
+      "authors": "Seyi Oluwadare, Chunlei Liang",
+      "venue": "Journal of Fluid Engineering · Under review"
     }
   ]
 }
